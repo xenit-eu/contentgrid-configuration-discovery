@@ -16,7 +16,7 @@ dependencies {
 
     testImplementation testFixtures(project(':contentgrid-configuration-api'))
     testImplementation 'org.assertj:assertj-core:3.27.7'
-    testImplementation 'org.awaitility:awaitility:4.3.0'
+    testImplementation 'org.awaitility:awaitility:4.4.0'
 
     testImplementation platform('org.testcontainers:testcontainers-bom:2.0.5')
     testImplementation 'org.testcontainers:testcontainers'
