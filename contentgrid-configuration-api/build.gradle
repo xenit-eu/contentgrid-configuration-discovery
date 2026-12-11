@@ -14,5 +14,5 @@ dependencies {
 
     testImplementation 'org.assertj:assertj-core:3.27.7'
     testImplementation 'io.projectreactor:reactor-test:3.9.0'
-    testImplementation 'org.awaitility:awaitility:4.3.0'
+    testImplementation 'org.awaitility:awaitility:4.4.0'
 }
